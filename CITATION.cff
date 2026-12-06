@@ -5,7 +5,7 @@ type: dataset
 authors:
   - name: DFR
 license: CC-BY-4.0
-repository-code: https://github.com/dfr-quantum/dfr-quantum
+repository-code: https://github.com/DFR-works/dfr-quantum
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24882450
