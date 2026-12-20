@@ -2,7 +2,7 @@
 
 DFR · Independent Research
 
-These thirty-five papers study finite-dimensional quantum information theory, entanglement measures, local operations and classical communication, quantum channels, coding bounds, and operator algebras. Each paper ships as a standalone PDF alongside a `-source.zip` archive containing its LaTeX source, verification scripts, and, for twenty-two papers, a pinned Lean 4 and Mathlib formalization covering core algebraic or combinatorial theorems. Archived on Zenodo under concept DOI [10.5281/zenodo.24882450](https://doi.org/10.5281/zenodo.24882450) (latest release `2026-12-13`: [10.5281/zenodo.25158774](https://doi.org/10.5281/zenodo.25158774)).
+These thirty-five papers study finite-dimensional quantum information theory, entanglement measures, local operations and classical communication, quantum channels, coding bounds, and operator algebras. Each paper ships as a standalone PDF alongside a `-source.zip` archive containing its LaTeX source, verification scripts, and, for twenty-two papers, a pinned Lean 4 and Mathlib formalization covering core algebraic or combinatorial theorems. Archived on Zenodo under concept DOI [10.5281/zenodo.24882450](https://doi.org/10.5281/zenodo.24882450) (latest release `2026-12-20`: [10.5281/zenodo.25465321](https://doi.org/10.5281/zenodo.25465321)).
 
 ## Entanglement, PPT and Rains bounds
 
