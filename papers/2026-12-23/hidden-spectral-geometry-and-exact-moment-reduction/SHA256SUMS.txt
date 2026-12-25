@@ -1,0 +1,3 @@
+ce455ca20a8185e36cca6646b1d7fcc9519b779ad7d3023b02d54124f408e774  README.md
+9f342a5360ae2ea1bc277054de52017b0d204a2e4d78a739082c1ae1cc51abc9  paper.pdf
+96aaafc81e9b77eb559891dbaf09dd378a9cb68e9ff3ff98fab3f10203e8eee2  hidden-spectral-geometry-and-exact-moment-reduction-source.zip

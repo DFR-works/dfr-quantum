@@ -1,0 +1,3 @@
+ada3f1c3ba4880bbe69b3203956149ed23a00f9be8adb9e073dcf9e1c2a1979b  README.md
+0c68ded7d8590621e3d5f4d7779a0b0046078cf0ca82bcd4a80e0887772bb567  paper.pdf
+23f0583f7c72383413846a84e556857c1d39006d693a46a592ecf98732830cfe  classical-and-quantum-memory-for-decisions-posed-after-storage-source.zip

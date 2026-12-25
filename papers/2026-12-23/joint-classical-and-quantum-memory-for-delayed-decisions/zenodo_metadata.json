@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Joint classical and quantum memory for delayed decisions: exact packing and hardness",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> The first part of a bipartite system must be compressed, into a classical label with $C$ values and a quantum register of dimension $D$, before the second part and the question to be answered arrive.</p>\n<p><strong>Main Results.</strong> For exact preservation of a known menu of projective tests the feasible pairs $(C,D)$ are those admitting a bin packing of the simple summands of an associated algebra; this extends to streams of arrivals. We derive NP-hardness of the decision, an explicit risk deficit for infeasible memory, and NP-hardness at constant precision for a family with one classical bit and one qubit.</p>\n<p><strong>Verification Scope.</strong> The script checks exactly, for small block sizes, that the witness is a projection whose coefficients span the block algebra; compares the deficit bound with exhaustive bin packing; tests the deficit, audit and edge inequalities on random instruments and random effects (floating point); and checks the hardness constant and the classical colouring attainment exactly. Not checked by the script: the general proofs, in particular optimality over all instruments, and the cited complexity results. The script does not use a proof assistant; see the Lean section below. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum memory",
+      "sequential decision problems"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/joint-classical-and-quantum-memory-for-delayed-decisions",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

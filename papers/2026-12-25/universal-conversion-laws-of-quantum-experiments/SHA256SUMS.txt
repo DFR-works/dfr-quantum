@@ -1,0 +1,4 @@
+227a6a7da7ff70dc5e6404d506fec06240ad109a8c2442737bcadef582da1dde  README.md
+ee848d0e24c6967b88a72edeecaf8dc77daa497d9fafde7849e92a98351614bd  universal-conversion-laws-of-quantum-experiments.pdf
+de23244d768ab2393df063b76436cdbfdaee0e4e6e7ddba1f1622f8f7364b9d9  universal-conversion-laws-of-quantum-experiments-source.zip
+44a85b6c0c96cdd3cf7cee5136e5463fd2f014a551722ff7bb25b3e7ad36dbcd  zenodo_metadata.json

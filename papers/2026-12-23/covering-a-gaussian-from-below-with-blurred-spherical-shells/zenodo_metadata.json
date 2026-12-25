@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Covering a Gaussian from below with blurred spherical shells",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> A uniformly random point on a sphere, blurred by Gaussian noise of standard deviation $\\sigma$, is mixed over at most $M$ radii and the mixture, of total mass $a$, is required to lie below the standard Gaussian density in $\\mathbb R^3$. We determine the limit of the largest $a$ when $\\sigma\\to0$ and $M\\sigma\\to\\lambda$.</p>\n<p><strong>Main Results.</strong> It is the value of a one-dimensional variational problem whose integrand involves a theta function. The missing mass is asymptotic to $4\\sqrt\\pi\\,\\lambda^{3/2}e^{-4\\lambda}$.</p>\n<p><strong>Verification Scope.</strong> verify.py performs floating point tests of the periodic Gaussian bound, the concavity inequality, the two asymptotic expansions and the construction on a grid. It exits with a nonzero status if any check fails. It checks finitely many instances and does not prove the theorems. The proofs are not machine formalised. They have had an internal independent proof reconstruction and have not been externally refereed. Floating point digits may differ between library builds.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/covering-a-gaussian-from-below-with-blurred-spherical-shells",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

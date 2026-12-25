@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Doubly exponential discrimination from two ordinary quantum experiments",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Two known pairs of qubit channels are given, with a hidden bit that selects one member of each pair. Used alone, each pair allows the bit to be decided with an error that decays only exponentially in the number of calls, even with arbitrary adaptive strategies.</p>\n<p><strong>Main Results.</strong> Used together they give a doubly exponential decay, without ever permitting a perfect decision. The order of use matters: one strategy makes all calls but one to the second pair and only the last call to the first, while the opposite grouping stays exponential. Parallel strategies and strategies with only classical memory between joint calls also stay exponential. All entries of the example are rational and all bounds are explicit.</p>\n<p><strong>Verification Scope.</strong> The script checks exactly trace preservation, the orthogonality relations, the contraction identity, the joint operator and the branch overlaps; simulates the two-experiment strategy in 150-digit arithmetic for n from 2 to 8; and tests the lower bounds on random adaptive strategies (floating point). Not checked by the script: the statements for all n and all strategies, and the cited classification used in one remark. The script does not use a proof assistant; see the Lean section below. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum memory",
+      "quantum channel discrimination",
+      "sequential decision problems"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/doubly-exponential-discrimination-from-two-ordinary-experiments",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

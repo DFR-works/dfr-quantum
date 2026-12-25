@@ -1,0 +1,4 @@
+09356a31734b404b109603906d6fe7c5e9161266f5c7a9481d3d243e2d6ec804  README.md
+c0704fbd5a39a82e1e44d6252849958587224777bc4b2f98cee01371b1adbec5  exact-universal-limits-of-quantum-observation.pdf
+4b85b6d6fdcd4d8fb690bfd0dd0274d2d4a7b8c764008f097960bc0f626a182e  exact-universal-limits-of-quantum-observation-source.zip
+69fe95eb8d46b11b4df8f9f7fe51a5d0db74cd579ee73b05159700a8d45071e8  zenodo_metadata.json

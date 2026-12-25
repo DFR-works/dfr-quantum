@@ -1,0 +1,3 @@
+60be9be9a946dc7dc523502082b2e6d57775bc30501d69f1d38d85a427aa8a93  README.md
+51626cec0668fca621aac8633abbc472c4d5581a42d1c7705e532cc72ca545fb  paper.pdf
+543fe99b1d550fc98c0759897e1ffd96c562c5cd7747fcc59139626a7e2186f5  collective-spectral-information-does-not-change-the-limit-source.zip

@@ -1,0 +1,3 @@
+3dc2d2584c2af5b3ab7b0b7790941aa039ac5dbc0f774ce695c5ed3aee8127e7  README.md
+9cf42dced7c723f5c112da8f439ec7f6ef721270d495b61b7e1a20168193b288  paper.pdf
+5480e171c21787b69d43b00055cefccb7d9b67ee94c570033764156c464a9bdc  universal-chernoff-retention-in-an-n-level-quantum-register-source.zip

@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "When is a noisy entropy rate computable? Two-sided mixing and effective return times",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We ask which restrictions on the memory of a stationary source make its entropy rate, or the entropy rate after independent noise, a computable number. For a finite-alphabet process with computable word probabilities it is enough that every block be asymptotically uncorrelated with its two-sided exterior, at a computably given rate that may be slightly slower than exponential.</p>\n<p><strong>Main Results.</strong> For a binary process produced by a countable-state Markov chain with computable transitions, the exact condition over all readouts of an irreducible positive recurrent chain is that the mean return time be computable, and finiteness of the mean return time is not enough: one explicit chain has noisy entropy rate, and hence phase-noise quantum capacity, Turing equivalent to the halting problem at every computable noise level below one half. All statements are proved analytically; the accompanying script checks finite identities and instances only.</p>\n<p><strong>Verification Scope.</strong> - Proved analytically: all theorems, propositions, lemmas and corollaries in the paper. No proof is formalized in a proof assistant. The proofs were checked by internal independent proof reconstruction, which is not external peer review. - Checked in exact integer and rational arithmetic (finite instances): the block layout and separations of the two-sided mixing theorem; balance equations and total mass of the threshold chain on finite halting tables; cylinder laws of periodic components; error-constant inequalities; window uniformity. - Floating-point corroboration only: total-variation and entropy-interval inequalities on small chains; finite insertion and faint-readout inequalities; a simulation of the recovery rule with worst-case perturbations. - Not established by computation: any limit, computability or noncomputability statement, or novelty. No halting problem is decided. The literature search was limited and no priority is claimed.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum memory",
+      "computability",
+      "quantum measurement"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/computable-noisy-entropy-rates",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

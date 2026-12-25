@@ -1,0 +1,3 @@
+50b1da87e5f2c015bba136e586944fedce16ffc06589aa6209ae66a0592e0ff8  README.md
+3819d9a164c80f84ed1e12d7b62cec1db89c48235c81c6f493fa78987e76ff4f  paper.pdf
+f9cd3acbab7ea09e6f73c33d1ee458bee7fb8f1a7ff64a883e81d1f001145ee3  bounded-quantum-memory-advantage-for-mirrored-rational-experiments-source.zip

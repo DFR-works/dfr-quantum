@@ -1,0 +1,3 @@
+d0f89818fe95a61ef879e0ca058a29cc1239b56e6f062c497a6aeef9e99b7db7  README.md
+80f3a0c0f855a2b4449f8116960d94039a82e09ce2b5c31aac68f4bfa751d248  paper.pdf
+7d2bee86d3478f10bdb29b7174e9e99fd36cf1252a3f985aa4b12f6c0860bfcf  coherent-memory-for-optimal-sequential-discrimination-of-two-quantum-states-source.zip

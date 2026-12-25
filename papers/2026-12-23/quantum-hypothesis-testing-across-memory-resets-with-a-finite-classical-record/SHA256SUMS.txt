@@ -1,0 +1,3 @@
+24d498433c861cbf7ffa7dc50d0399335e8ea9bf3c54b779ba57f0db0d0c010b  README.md
+cedfa42f70591902c9d791d40287987a91fff7e11334493b91b78b06c192de55  paper.pdf
+cf9af44e7a70372f9cc0f0af7e697f07c1831f86be217fb6a4225f923943fb33  quantum-hypothesis-testing-across-memory-resets-with-a-finite-classical-record-source.zip

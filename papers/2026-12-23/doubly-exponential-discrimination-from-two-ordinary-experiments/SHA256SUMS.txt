@@ -1,0 +1,3 @@
+215779c15e0a6e6fb64f75f5dfced9e34d109830d17a044f974bce26f5146135  README.md
+e5b13b1b8914a4e5e7b74007810821d29b946b28061de6380eb2f04b02845e58  paper.pdf
+c3762325315c2e7edf0db20ef0266e26072217a53326d3725dc06ec09bfb8805  doubly-exponential-discrimination-from-two-ordinary-experiments-source.zip

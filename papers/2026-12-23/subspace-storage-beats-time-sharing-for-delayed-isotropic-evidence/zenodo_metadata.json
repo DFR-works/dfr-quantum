@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Subspace storage beats time-sharing for delayed isotropic evidence",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Either $n$ copies of an isotropic state of two $d$-level systems, or $n$ copies of the maximally mixed state, are to be identified; all first halves must be stored before any second half arrives, in a coherent memory of $R$ nats per copy with unlimited classical records. The natural baseline keeps a fraction of the systems intact and measures the others one at a time.</p>\n<p><strong>Main Results.</strong> We show that for every $d\\ge3$ and all sufficiently pure states this time-sharing baseline is strictly suboptimal in Chernoff exponent at every rate $0&lt;R&lt;\\ln d$. The better strategy keeps a random low-dimensional subspace of some systems. The case $d=2$ is not decided by the argument.</p>\n<p><strong>Verification Scope.</strong> The script builds the Weyl instrument for (d,D) = (3,2), (4,2), (4,3), (5,3) and checks completeness and branch states (floating point). It evaluates the tabulated instances in 60-digit decimal arithmetic, using a tangent-line upper bound for the time-sharing maximum, and checks the sign of the gap at the time-sharing maximiser for d up to 8 at 1-r = 1e-60. Not checked by the script: the uniform asymptotic argument behind the theorem. No proof assistant was used. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum Chernoff bound",
+      "quantum memory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/subspace-storage-beats-time-sharing-for-delayed-isotropic-evidence",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

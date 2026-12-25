@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "Discrimination speeds of quantum channels with a qubit input",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Two known quantum channels with a two-dimensional input are to be told apart by an adaptive strategy with $n$ calls. Let $p_n$ be the least error probability.</p>\n<p><strong>Main Results.</strong> Depending on the linear spans of their Kraus operators, $p_n=0$ for some $n$, or $\\log(1/p_n)$ is of order $n$, or $\\log(1/p_n)$ is of order $2^n$ although $p_n&gt;0$ for every $n$. This behaviour was reported in earlier work for general input dimension; we give a short self-contained treatment of qubit inputs. Our principal result is a classification of the doubly exponential case by Choi ranks: it does not occur when both ranks are two, when one channel has rank one or when one has full rank, and for qubit outputs it occurs for Choi ranks $\\{2,3\\}$ and for no other pair of ranks.</p>\n<p><strong>Verification Scope.</strong> Machine checked: the statements listed above. Case 4 is encoded by its algebraic data with the input basis already chosen so that the common kernel is spanned by |1&gt;, and Choi ranks are dimensions of Kraus spans. Proved analytically only: the classification of the main theorem, the change of input basis, the lower bounds as statements about strategies, the tester constructions (including the use of Jordan's lemma), the output-cosine bound of the local-probe lemma, and the facts that the listed spans of the explicit pair are the Choi ranges of the stated channels and that restrictions to the other subspaces intersect. The main theorems are not machine checked as a whole.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum channel discrimination",
+      "quantum instruments"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/discrimination-speeds-of-qubit-input-quantum-channels",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

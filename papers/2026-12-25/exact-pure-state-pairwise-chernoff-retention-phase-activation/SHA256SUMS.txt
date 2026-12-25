@@ -1,0 +1,4 @@
+460538bc61bc1b2fb49f3c317847281311cef9c8891860c073495ea8b6f197a6  README.md
+ba09fcab91b509707ea801d75010fdbdcddd31c8dfce2a4b1ddea697e3aab9b5  exact-pure-state-pairwise-chernoff-retention-phase-activation.pdf
+8840e9daf4c8f037626f0181e0348fc09bbdbc6055ee23030b1c7322a7031bc1  exact-pure-state-pairwise-chernoff-retention-phase-activation-source.zip
+ff46cccb95a4b9a5edce8aa1f64fcc201c1cc5ea250986a0f8239da83290869c  zenodo_metadata.json

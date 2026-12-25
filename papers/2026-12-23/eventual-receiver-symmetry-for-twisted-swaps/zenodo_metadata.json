@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Eventual receiver symmetry for twisted swaps and its failure at interior channel parameters",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Consider the sum of interactions between a central system and $k$ receivers, each interaction exchanging two basis labels with a phase. In fixed dimension $d\\ge3$, every ground state eventually has symmetric receiver support precisely when some triangle has nontrivial phase product.</p>\n<p><strong>Main Results.</strong> The proof uses a uniform compression gap and exact orthogonality after measuring the longest row of a Young diagram. For symplectic twists we obtain eventual symmetric optimality at both endpoints of a channel family. In dimension nine an explicit construction instead gives a strict advantage outside the symmetric subspace for each fixed parameter in $(1/3,1)$.</p>\n<p><strong>Verification Scope.</strong> verify.py checks the nine-label phase identities, the Fourier square, the compression constants at small ranks and the exact witness inequality 50Q&gt;299; a second script builds the trial vector as an actual vector on words for small group sizes and checks the two block formulas for its energies in floating point. The spectral, representation-theoretic and limiting arguments are analytical. No proof assistant was used. Internal proof reconstruction is not external peer review. Priority is not certified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum channel discrimination",
+      "representation theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/eventual-receiver-symmetry-for-twisted-swaps",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

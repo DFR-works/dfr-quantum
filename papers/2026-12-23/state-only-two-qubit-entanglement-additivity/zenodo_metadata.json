@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "A state-only test for two-qubit entanglement additivity",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We characterise the two-qubit states whose relative entropy of entanglement, with respect to separable, PPT or Rains comparisons and a range of relative entropies, is additive on tensor powers. Additivity fails, already at two copies, exactly when the state is entangled, fails a commutation test with its marginals and fails a marginal-difference test; otherwise it holds at every number of copies.</p>\n<p><strong>Main Results.</strong> The proof uses a common modular phase for all tensor factors and a positive covariance that forces strictness. Lists with exactly one exceptional state are not decided.</p>\n<p><strong>Verification Scope.</strong> verify.py checks, in exact rational or symbolic arithmetic, the example states of the last section (spectra, marginals, determinants, c, d), the explicit separable competitor and its entropy drop, and further finite algebra; in floating point it checks covariance identities and solves the two-copy linear test by semidefinite programming at the Umegaki order for sampled exceptional and non-exceptional states. The floating-point checks are corroboration, not proof, and no script checks the general analytic argument or other orders \\alpha,z in full. verify.py uses no proof assistant; selected steps are separately checked in Lean (below). Internal proof reconstruction is not external peer review. Priority is not certified. Machine checked: the rank-four linear-algebra step, the last linear step of rank three, the spectral and covariance identities, and the exact example data and scalar certificate inequalities. Proved analytically only: Theorems ref{thm:main} and ref{thm:pairs}, the modular gradient criterion, semidefinite duality and Rains certificates, the separability arguments and the reduction to ranks three and four, the existence and properties of the mixing variable V, the use of the covariance to obtain strictness, and the derivation of the closed form of delta and of the gain expression from the explicit competitor. The main theorems are not machine checked as a whole.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "entanglement",
+      "tensor networks"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/state-only-two-qubit-entanglement-additivity",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

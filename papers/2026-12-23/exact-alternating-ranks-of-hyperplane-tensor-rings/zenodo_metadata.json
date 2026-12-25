@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Exact alternating ranks of hyperplane tensor rings",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We determine the maximum rank of the alternating flattening of a ring of $2d$ matrices with $b^2-1$ local labels, for every bond dimension $b\\ge2$ and every $d$, and show that one repeated tensor attains the site-dependent maximum.</p>\n<p><strong>Main Results.</strong> The kernel is identified with the dual of a twisted cyclic quotient, which gives an exact recurrence at any invertible twist. We also treat every other bipartition and singular trace normals of fixed rank.</p>\n<p><strong>Verification Scope.</strong> verify.py runs exact finite checks: the count formula, a modular 241 x 241 minor, orbit and contraction checks, the reduced cyclic complex for sample twists, the singular-normal cases, and an independent direct contraction over a prime field of Theorems 1--3 at small b,d. Finite-field rank checks and finitely many instances do not prove the statements for all b,d; those rest on the written proofs. The script does not use a proof assistant; see the Lean section below. Internal proof reconstruction is not external peer review. Priority is not certified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "tensor networks"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/exact-alternating-ranks-of-hyperplane-tensor-rings",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

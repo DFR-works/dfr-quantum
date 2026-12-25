@@ -1,0 +1,3 @@
+228113d81b2fb2ca41387e6e94f5150456dd2546a3d741d8bd2208af8fce4c32  README.md
+3eb8b226d93a12498ee56fd5c130af0de90d72a7f6c0768cb682f137e8dc09ab  paper.pdf
+06cb08af6ebe6aff595a120c901d59e65e1003d335c524ec3ffe73fc8d3d7104  exact-alternating-ranks-of-hyperplane-tensor-rings-source.zip

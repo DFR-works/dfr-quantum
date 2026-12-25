@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "The universal classical structure of hidden quantum information",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> Rank-limited and copy-limited access to hidden quantum information can often be reduced to classical observation spaces.</p>\n<p><strong>Main Results.</strong> The universal rank-transfer constant is determined at all orders with a(n)/n^3 -&gt; 4/9; the dimension-uniform state-local compression distortion and the fixed-copy entropy ambiguity law are determined.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; finite checks. Not peer reviewed. Partial Lean 4.36.0 + Mathlib formalization (no sorry; only propext, Classical.choice, Quot.sound). Lean checks: the Schur-complement inequality A^2/a + C^2/b &lt;= 1 from positivity of the associated quadratic form; the optimization A &lt;= (t + sqrt t)/2 and its attainment; the moment identities of the two-valued variable; the comparison with the affine constant and the large-rank limit 3/4 of m times the distortion, t = m/(m+1); the Lagrange extrapolation upper bound behind the reciprocal-grid constant; the elementary minimizations giving the low-order values 2 and 8. Not formalized: the twirling and dimension-uniformity arguments, the positive-kernel construction, the instrument obstruction, the cubic rank law and the entropy ambiguity law.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "approximation theory",
+      "polynomial extrapolation",
+      "entropy estimation",
+      "equilibrium measure"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-classical-structure-of-hidden-quantum-information",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

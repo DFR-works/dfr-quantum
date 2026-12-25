@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Exact sampling of a qubit effect determinant with four copies",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> An unknown qubit effect $0\\le X\\le I$ is accessible only through independent copies of the flagged state $\\rho_X=\\mathrm{diag}(X,I-X)/2$. We give a variable-length protocol that outputs a coin of bias exactly $\\det X$ and uses four copies on average, for every $X$.</p>\n<p><strong>Main Results.</strong> No protocol, with arbitrary adaptivity and quantum memory, can have a smaller worst-case average. The number of copies has uniformly exponential tails and variance between $4$ and $12$.</p>\n<p><strong>Verification Scope.</strong> verify.py checks in exact rational arithmetic the symmetric-projector and partial-trace identities up to seven copies, the per-step probabilities, the telescoping identity, conservation and the endpoint laws on grids of spectra; in floating point it evolves the actual projective measurement on non-diagonal random effects. These are finite checks; the theorems rest on the written proofs and the Lean formalization below. Internal proof reconstruction is not external peer review. Priority is not certified. - Source: lean/DeterminantFactory.lean (Lean 4.36.0 with Mathlib, commit fc4f59e5). Toolchain and build files: lean-toolchain, lakefile.toml. - No sorry, no admit, no added axiom. #print axioms reports only propext, Classical.choice and Quot.sound; see lean/axioms.txt. - Full formalization of the theorems: exactness, expected number of copies, termination, variance and tail bounds, and the minimax lower bound. - The lower bound is proved over the abstract Protocol structure (effects on the first N copies); that every adaptive protocol with quantum memory defines such effects is argued in the text. To check the proofs: lake update lake exe cache get lake build</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum memory",
+      "quantum measurement"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/exact-qubit-determinant-sampling-with-four-copies",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "title": "Universal Chernoff exponent retention of 1-1/N in an N-level quantum register",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> A large number $k$ of copies of one of two known finite-dimensional states must be stored in a quantum register with a fixed number $N\\ge2$ of levels, after which the two hypotheses are discriminated. We prove that for every pair of states a suitable channel keeps at least the fraction $1-1/N$ of the quantum Chernoff exponent of the $k$ copies, asymptotically in $k$, and that no larger fraction is guaranteed for all pairs.</p>\n<p><strong>Main Results.</strong> The lower bound rests on a one-shot compression inequality and on an isometric dilation lemma for two opposing chains of subspaces; the upper bound uses a family of commuting qubit states. The pair of states is known to the designer, the channels are collective, and the constants are far too large for finite-size use.</p>\n<p><strong>Verification Scope.</strong> - Track: complete written proofs, with a Lean-verified core (Track B plus Lean core; see Lean verification). The work has not been peer reviewed. - Internal independent proof reconstruction: every step of the two theorems and their lemmas was re-derived. - Exact checks (verify_exact.py): the isometry and both chain inclusions of Lemma 5 on 150 sampled instances in rational arithmetic, several close to the allowed overlap limit, with 40 negative controls; the polynomial identity of Section 7 for n &lt;= 60; the overlap bound in Lemma 3 on a parameter grid. - Numerical corroboration (verify_numeric.py): end-to-end tests of Theorem 2 on small mixed inputs; the inequalities of Lemmas 3 and 4; Lemma 5 on complex inputs; steps of the proof of Theorem 1(b); an N = 2 consistency check. - Not covered: these are finite sampled instances. They do not certify the general statements, and they cannot test the limit k -&gt; infinity in Theorem 1(a). The end-to-end bound of Theorem 2 is very loose on the sampled inputs, so passing it is weak evidence about its constants. - Source: lean/RetentionCore.lean (Lean 4.36.0 with Mathlib, commit fc4f59e5). Toolchain and build files: lean-toolchain, lakefile.toml. - No sorry, no admit, no added axiom. #print axioms reports only propext, Classical.choice and Quot.sound; see lean/axioms.txt. - Partial formalization (Lean-verified core). Proved in Lean: the two-chain dilation lemma, the target-operator lemma (trace bound in spectral form), the fine-grid register lemma, and the recursion, polynomial identity and endpoint estimate of the upper bound. - Schur-Weyl duality, operator monotonicity, the one-shot theorem, the construction of the minimal subcover and the asymptotic main theorem rest on the written proofs only. To check the proofs: lake update lake exe cache get lake build</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum Chernoff bound",
+      "quantum memory",
+      "quantum channel discrimination"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/universal-chernoff-retention-in-an-n-level-quantum-register",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-chernoff-retention-mixed-quantum-states",
+        "relation": "isContinuedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

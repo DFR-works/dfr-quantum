@@ -1,0 +1,3 @@
+e0b178313109397aac6709321eed68e395834a9b090e72efeba6fca0863eac6f  README.md
+031089f1c50bd64b2123660db24e9e88153a8b0600e5be1eff89dbc668bee209  paper.pdf
+96bfbd4676aa3d18f389d55b7bdc53f4247cb410feefb333fbc1ace30561798a  arbitrarily-many-kraus-operators-for-binary-outcome-instruments-source.zip

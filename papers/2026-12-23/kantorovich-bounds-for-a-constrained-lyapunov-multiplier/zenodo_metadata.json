@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "Kantorovich-type bounds for the multiplier of a constrained Lyapunov problem",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We minimize $\\tr(XPX)$ over positive operators $X$ with a prescribed lower bound on a finite-dimensional subspace. The multiplier $\\Gamma=PX+XP$ is positive, and we bound it, and the rank it can have, in terms of the condition number $\\kappa$ of $P$.</p>\n<p><strong>Main Results.</strong> The bounds rest on a sharp inequality of Kantorovich type for the Cauchy kernel. We also prove a sharp lower bound for the norm of a self-adjoint $X$ when one column of $PX+XP$ vanishes. Rank guarantees for $\\kappa\\le 78.49,\\,576,\\,2900$ follow from three rational certificates checked by Sturm's theorem.</p>\n<p><strong>Verification Scope.</strong> Analytical proofs; no proof assistant was used. - Exact: the three Sturm certificates and the kernel identity. - Numerical: the three equality examples. - Not covered by the script: the operator-theoretic arguments and any novelty question. SHA256SUMS.txt lists the package digests.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "operator algebras"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/kantorovich-bounds-for-a-constrained-lyapunov-multiplier",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

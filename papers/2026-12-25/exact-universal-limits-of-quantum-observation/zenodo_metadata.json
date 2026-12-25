@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Exact universal limits of simultaneous quantum observation",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> A single, possibly collective, quantum measurement must preserve the pairwise distinguishability of a finite family of quantum states.</p>\n<p><strong>Main Results.</strong> The worst-case retained fraction of every pairwise Petz Chernoff information is 3/5 for strictly equidistant full-rank families and 0 for unrestricted families, already for qubits; it equals 1/L for scale ratio L &gt;= 2 and 3/(4+L) for L &lt;= 3/2, and equals 1/K for K commuting groups.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; finite numerical checks. Not peer reviewed. Partial Lean 4.36.0 + Mathlib formalization (no sorry; only propext, Classical.choice, Quot.sound). Lean checks: the tournament selection step; the branch-intersection bound and its attainment; the finite ratio (3r+1)/(5r+1) and its limit 3/5; the root-of-unity filter and a weighted norm estimate of the phase-orbit argument; the constants of the explicit finite zero-floor witness, the limit 2/B of the witness bound and its arbitrary smallness; elementary scalar, AM-GM and Cauchy-Schwarz steps; envelope ordering and endpoint agreement. Not formalized: the operator inequalities, the measurements (POVMs) and their constructions, the compression and pinching arguments, and the regularized limits.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum hypothesis testing",
+      "quantum Chernoff bound",
+      "multiple hypotheses",
+      "quantum measurement",
+      "Renyi divergence"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/exact-universal-limits-of-quantum-observation",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

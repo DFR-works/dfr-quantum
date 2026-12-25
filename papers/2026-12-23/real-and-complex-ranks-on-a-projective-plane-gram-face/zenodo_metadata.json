@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Real and complex ranks on a projective-plane Gram face and a quartic obstruction",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We study positive semidefinite Gram matrices constrained by point--line incidences of the projective plane of order three. At a balanced, saturated four-point star, a complex realization exists in dimension six while every real realization needs dimension at least seven.</p>\n<p><strong>Main Results.</strong> We give independently checkable certificates for a local complex solution and for a global real rank exclusion. In the next real rank, a positive degree-four functional satisfies every quadratic equality and all thirteen free-entry box constraints. This limits the power of a specific relaxation without deciding feasibility in dimension seven.</p>\n<p><strong>Verification Scope.</strong> verify.py reconstructs the incidence system and checks, in integer and exact field arithmetic with outward rounding, the Gram-margin certificate for the real exclusion, the contraction bound for the complex solution, and the thirty moment and localizer blocks. It reads the integer certificate file; no solver is run. The reductions (Schur complement, contraction argument, moment decomposition) are analytical. No proof assistant was used. Internal proof reconstruction is not external peer review. Priority is not certified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/real-and-complex-ranks-on-a-projective-plane-gram-face",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

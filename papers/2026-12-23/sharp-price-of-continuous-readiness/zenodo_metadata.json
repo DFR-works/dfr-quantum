@@ -1,0 +1,34 @@
+{
+  "metadata": {
+    "title": "The sharp price of continuous readiness",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> A learner identifies one of finitely many hypotheses by choosing one experiment at a time and retaining all outcomes. We compare the error exponent $E$ of a learner that knows its decision date in advance with the exponent $A$ that a single causal policy sustains at all large dates.</p>\n<p><strong>Main Results.</strong> Over finite experiments with strictly positive outcome probabilities, $\\sup E/A=2$; no fixed experiment attains the value, and four hypotheses, three experiments and at most three outcomes approach it. The same family shows that knowledge of an upper bound on the date removes almost all of the loss, and we determine the leading order of the worst-case loss when the learner receives one of $K$ messages about the date. The supremum remains two for adaptive discrimination of memoryless quantum devices.</p>\n<p><strong>Verification Scope.</strong> - Proved analytically: all theorems, lemmas and corollaries in the paper. The Lean verification section lists what is also machine checked. The proofs were checked by internal independent proof reconstruction, which is not external peer review. - Checked in exact integer and rational arithmetic (finite instances): cost identities of the four-label table and its outcome rules; the value 49979999/25012501 &gt; 1.9982; the known-bound policy guarantee over all outcome sequences for small L and T; date selection over all action sequences for small n, and under sampled policies at n = 10, 25, 50; Bayes-error bounds for small tables; finite instances of the many-label schedule and two-date lemmas; three negative controls. - Floating-point corroboration only: inequalities used for the strict improvement on small tables; numerical behaviour of the message bounds. - Not established by computation: the supremum, any limit, or novelty. The literature search was limited and no priority is claimed. - Source: lean/SharpPrice.lean (Lean 4.36.0 with Mathlib, commit fc4f59e5). Toolchain and build files: lean-toolchain, lakefile.toml. - No sorry, no admit, no added axiom. #print axioms reports only propext, Classical.choice and Quot.sound; see lean/axioms.txt. - Partial formalization (Lean-verified core). Theorem 1 (sup E/A = 2), the four-label witness, the bound A &gt;= E/2 and Theorem 3 (known upper bound on the date) are proved in Lean. - Theorem 2 (strict improvement), Theorem 4 (advice asymptotics), the memoryless-quantum-channel corollary and the single-policy attainment of E/2 rest on the written proofs only. To check the proofs: lake update lake exe cache get lake build</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum memory",
+      "sequential decision problems"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/sharp-price-of-continuous-readiness",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      },
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-price-of-continuous-readiness",
+        "relation": "isContinuedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

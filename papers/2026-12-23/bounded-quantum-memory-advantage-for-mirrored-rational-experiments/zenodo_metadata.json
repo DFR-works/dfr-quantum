@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Bounded quantum memory advantage for mirrored rational experiments",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> A controller chooses between two classical queries in order to identify a hidden bit with zero error, and its persistent memory is the resource. We treat experiments in which the two queries are mirror images, the likelihood ratios are rational, and the prior odds are either even or the reciprocal of the largest ratio.</p>\n<p><strong>Main Results.</strong> At excess expected query count $e^{-L}$, the least classical and quantum memory dimensions, with or without a free clock, all have exact order $L^{r-1}$, where $r$ is the multiplicative rank of the likelihood ratios. The proof steers beliefs back to the decision threshold by undoing earlier observations. The question whether some rational experiment outside this class has an unbounded quantum advantage is not settled here.</p>\n<p><strong>Verification Scope.</strong> - verify.py: exact rational checks of parameters, Bellman signs, the lower-bound constructions, state counts and a perturbed instance. - verify_pairs.py: brute-force search for separating words; its value-iteration comparison is floating point (numerical corroboration only). - verify_lemmas.py: exhaustive finite tests of the homing lemma and random tests of the colouring lemma. The scripts check finitely many instances. They do not prove the asymptotic theorems, and the proofs are not machine formalized. The proofs have had internal independent proof reconstruction and have not been externally refereed. The question whether some rational experiment outside the mirrored class has an unbounded quantum advantage is not settled.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum memory",
+      "finite-memory algorithms",
+      "sequential decision problems",
+      "Bayesian decision theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/bounded-quantum-memory-advantage-for-mirrored-rational-experiments",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

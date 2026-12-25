@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "One measurement for every prior: exact minimax regret for two pure states",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Two known pure states with overlap $c$ are to be discriminated, but the measurement must be made before the prior is revealed. We determine exactly the least worst-case excess of the Bayes error over the Helstrom error.</p>\n<p><strong>Main Results.</strong> The problem reduces to mean-zero laws on $[-1,1]$, and the optimal law has potential $\\max\\{|\\tau|,\\sqrt{1-c^2+c^2\\tau^2}-\\delta\\}$, where half of $\\delta$ is the optimal excess and $\\delta$ solves a one-dimensional equation. This gives the optimal measurement explicitly, its uniqueness among real rank-one measurements, and the limits $c^2/4$ as $c\\to0$ and a constant multiple of $\\sqrt{1-c^2}$ as $c\\to1$.</p>\n<p><strong>Verification Scope.</strong> The script compares the formula with the rebuilt measurement and an independent discretised linear program on sample values, in floating point, with a negative control. The quoted maximum and limiting constant are numerical values. The theorems are also formalized in Lean (next section). There has been no external peer review. The proofs were checked by internal independent proof reconstruction. - Source: lean/MinimaxRegret.lean (Lean 4.36.0 with Mathlib, commit fc4f59e5). Toolchain and build files: lean-toolchain, lakefile.toml. - No sorry, no admit, no added axiom. #print axioms reports only propext, Classical.choice and Quot.sound; see lean/axioms.txt. - Full formalization of the theorems: minimax value and attainment, Helstrom error, optimal measurement, uniqueness (all complex POVMs on the span), Green identity and both limits. - Quoted decimal values are numerical evaluations and are not certified by Lean. To check the proofs: lake update lake exe cache get lake build</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum state discrimination",
+      "quantum measurement",
+      "Bayesian decision theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/one-measurement-for-every-prior-two-pure-states",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

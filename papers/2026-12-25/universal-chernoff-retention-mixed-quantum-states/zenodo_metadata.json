@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "Universal Chernoff retention of 1-1/N for arbitrary finite-dimensional mixed quantum states",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> A large number k of copies of one of two known finite-dimensional quantum states is stored in a register with N levels by a collective channel, after which the two hypotheses are discriminated. The paper determines how much of the quantum Chernoff exponent survives in the worst case.</p>\n<p><strong>Main Results.</strong> For every pair of states, mixed or pure, in every finite dimension, a suitable channel retains at least the fraction 1-1/N of the quantum Chernoff exponent up to an additive O(1) loss, and no larger fraction is guaranteed for all pairs. The proof uses a dimension-free one-shot compression inequality for a tridiagonal-exponential register. Constants are very large and the states are assumed known.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; partial Lean 4 formalization of algebraic and combinatorial identities only; finite numerical and symbolic checks. Not peer reviewed.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum Chernoff bound",
+      "quantum memory",
+      "quantum data compression",
+      "finite-dimensional quantum register"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-chernoff-retention-mixed-quantum-states",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

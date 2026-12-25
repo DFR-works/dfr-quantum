@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Conversion laws for controlled and quantum experiments: adaptive Rényi envelopes, exact filter costs and monotone duality",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> How many uses of one binary quantum or classical experiment are needed to reproduce another exactly, when conversion is by physical operations.</p>\n<p><strong>Results.</strong> For finite controlled classical experiments the asymptotic cost is given by a Rényi-divergence envelope that one adaptive policy attains at all orders. Also: finite-horizon and batch-adaptivity bounds, exact costs for a heralded filter source and filter targets, an additive-monotone duality with catalyst removal, classical-quantum extensions and entanglement necessity.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; numerical checks of examples; a partial Lean 4 core of elementary steps (the main theorems are not formalized). Not peer reviewed.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "comparison of experiments",
+      "Rényi divergence",
+      "adaptive strategies",
+      "quantum channel conversion",
+      "quantum resource theory",
+      "Blackwell order",
+      "Lean 4"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-conversion-laws-of-quantum-experiments",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

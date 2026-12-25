@@ -1,0 +1,3 @@
+a65ef25e5b66aec7222d309a9b79ed64400d5a462bcc117080f942af1f123964  README.md
+ee72d22eb368e4fb5c86d9b46bb3e6b8bac4d484b0c36a8389453cf368539226  paper.pdf
+133f1d3d9cd01ab0948cb954cc19ea6e39f312ef37215fb472ba4ba12b3fab0a  computable-noisy-entropy-rates-source.zip

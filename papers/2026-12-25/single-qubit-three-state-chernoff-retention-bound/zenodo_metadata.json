@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "Three quantum states retain less than two: a single-qubit bound on simultaneous Chernoff retention",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> A single measurement must preserve the Chernoff distinguishability of every pair in a family of quantum states.</p>\n<p><strong>Main Results.</strong> The worst-case retention for three states is at most (3+sqrt 2)/7, strictly below the two-state value 2/3, already for qubits. The two-state value is a sharp infimum that no pair attains.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; finite checks; Lean for exponent arithmetic only. Not peer reviewed.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum hypothesis testing",
+      "quantum Chernoff bound",
+      "multiple hypotheses",
+      "qubit",
+      "quantum measurement"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/single-qubit-three-state-chernoff-retention-bound",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

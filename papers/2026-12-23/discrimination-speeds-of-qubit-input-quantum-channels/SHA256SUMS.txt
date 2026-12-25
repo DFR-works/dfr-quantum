@@ -1,0 +1,3 @@
+c3c8ab79e838664005df92c24cf10e94db3bb724c99018a76f1dde7b037622f1  README.md
+b4ed3ae8643c048af3a52183b5943d41e0660b83c58f8967b348387c4841f1b1  paper.pdf
+c0e3c34de849743ce190e6d7df46a3db7a09d5dc2f6e2746591c46849b083506  discrimination-speeds-of-qubit-input-quantum-channels-source.zip

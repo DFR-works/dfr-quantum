@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "Testing a coin with one qubit of memory: vanishing error and a polynomial lower bound",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> A coin with one of two known biases is tossed repeatedly and a device with bounded memory must say which coin it is. We give a controller with time-independent rules that uses a single qubit and no classical memory, whose error at every time from a chosen horizon $n$ onwards is $O(\\sqrt{\\log n/n})$, with an explicit constant; no device with one classical bit and time-independent rules has long-run error below a positive constant.</p>\n<p><strong>Main Results.</strong> We also show that every controller with a memory of dimension $D$ has error at least of order $n^{-2(D-1)}$ somewhere in the window $[n,2n]$. The controller depends on the horizon $n$.</p>\n<p><strong>Verification Scope.</strong> The script checks that the controller is trace preserving, that its Kraus operators give the stated Bloch map, the closed formula against direct iteration, the expansion of the stationary point and the error constant at large n, the domination lemma and the window lower bound on controllers of dimension two to four. The domination lemma is tested on a rescaled quantity: the smallest beta with P^n rho &lt;= beta A_M (A_M a truncation of A, so A_M &lt;= A) is computed and must not exceed B; for rational controllers the script also certifies P^n rho &lt;= 1.01 beta A_M in exact rational arithmetic and confirms that 0.99 beta is rejected. The observed beta is far below B, so this does not probe the sharpness of B. The other checks are in floating point. Not checked by the script: the general statements, and the cited classical theorem of Hellman and Cover. No proof assistant was used. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum memory",
+      "finite-memory algorithms"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/testing-a-coin-with-one-qubit-of-memory",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

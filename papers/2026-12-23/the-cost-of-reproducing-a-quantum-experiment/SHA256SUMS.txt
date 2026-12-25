@@ -1,0 +1,3 @@
+8bc5b871d4b71f6488f5c3a655488a1acd9b1f0c81ccb310f799a7f809b4f861  README.md
+9a45c4576cf2f04931a10f4bbf50b01aa99f46befac57f12e4b0b2a31c19c18f  paper.pdf
+a2234796f93715d87e25dd509034c16ee644fb6eeeff3ad1b7cb0c6b013dc106  the-cost-of-reproducing-a-quantum-experiment-source.zip

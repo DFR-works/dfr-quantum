@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "Coherent memory for testing entangled pairs in any delivery order",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We study how much coherent memory optimal binary discrimination needs when the two halves of $n$ independent bipartite quantum observations arrive one at a time in an arbitrary known order $\\pi$, and we write $w(\\pi)$ for the largest number of pairs that are simultaneously unfinished. For isotropic evidence of local dimension $d$ against the maximally mixed state, exact optimality needs memory dimension exactly $d^{w(\\pi)}$, apart from likelihood ties; for every faithful Bell-diagonal law without label-shift symmetry and $d=2^m$, every protocol of memory dimension $D$ has Bayes risk at least $c_1(d^{w(\\pi)}/D)^{c_2}$ times the unrestricted risk, with $c_1,c_2&gt;0$ independent of $n$, $\\pi$ and $D$.</p>\n<p><strong>Main Results.</strong> The proof reduces one cut of the order to a shift-overlap inequality and combines it with qubit hypercontractivity and exponential tilting. All encoders are allowed and classical memory is unlimited; the null state is maximally mixed, the constants are not sharp, and the sharp exponent of the trade-off is not determined.</p>\n<p><strong>Verification Scope.</strong> - Proved analytically: all theorems, lemmas, propositions and corollaries, by the written proofs, checked by internal independent proof reconstruction. This is not external peer review. - Formal proof: partial, in Lean. Only the steps listed under Lean verification are formalized in Lean; the paper as a whole is not. - Exact computation: verify.py part A (17085/17085), code/verify_exact.py (28025) and code/verify_cleanroom.py (20) use integers, fractions and modular arithmetic on finite instances, including the certificate table. - Numerical corroboration (not proof): verify.py part B (473/473), code/verify_numeric.py (821), code/verify_certificate.py (8) and code/verify_adversarial.py (52, search that can only falsify). - Negative controls: a spread bound with exponent 1 is violated, and the single-bit strategy that is optimal for a shift-invariant law fails for a non-invariant law. - Not covered by any script: the asymptotic steps (Berry-Esseen constants and uniformity in n, the order and D). - Novelty rests on a limited literature search; no priority claim is made. SHA256SUMS lists the package digests.</p>\n<p><strong>Lean verification.</strong> Partial. The file lean/DeliveryOrderCore.lean (Lean 4.36.0, Mathlib v4.36.0; 7 theorems, no sorry or admit, only the axioms propext, Classical.choice and Quot.sound; report in lean/axioms.txt) checks selected finite, algebraic and combinatorial steps. Checked: the Hamming-sphere difference lemma, for every nontrivial abelian label group; the step of the exact memory theorem from orthogonality across the threshold to tr(rho_jW_g)=0 for all g != 0, hence rho_j prop. to I; the resulting bound: a nonzero Kraus operator with that orthogonality needs memory dimension at least d^w, for any operator basis with the Weyl normalisation; the likelihood threshold equivalence and the choice of side information. Not formalized: the protocol model, the relaxation to one cut, the perfect-discrimination step that yields the orthogonality, sufficiency, the power-law theorem, the product law for block encoders and all other results. The paper as a whole is not machine verified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum memory",
+      "entanglement",
+      "Bell nonlocality",
+      "Bayesian decision theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/coherent-memory-for-testing-entangled-pairs-in-any-delivery-order",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

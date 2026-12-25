@@ -1,0 +1,32 @@
+{
+  "metadata": {
+    "title": "Exact pairwise Chernoff retention for pure quantum states: forest criterion, phase-delayed activation and asymptotic full retention",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> A single measurement on a finite family of pure quantum states produces one classical distribution per state. The question is when these distributions preserve every pairwise Chernoff exponent simultaneously.</p>\n<p><strong>Results.</strong> Exact preservation is possible if and only if the nonzero overlaps follow a rooted forest and multiply, with their complex phases, along ancestor chains; the minimal number of outcomes is then the rank of the Gram matrix. Without such a forest and with all overlaps nonzero there is a strict gap. There are qubit triples for which exact retention on k copies occurs precisely at multiples of a prescribed integer, or never. Every finite pure-state family approaches full retention asymptotically with at most C(M,2)+M outcomes. Also: an explicit three-outcome trine-type measurement and a pair-sector construction for mixed states with pairwise trivially intersecting supports.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs, not peer reviewed; finite exact checks of algebraic identities; a partial Lean 4 core of 22 elementary steps (the main theorems are not formalized). Literature priority has not been established.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum Chernoff bound",
+      "quantum state discrimination",
+      "pure states",
+      "measurement compression",
+      "Gram matrix",
+      "antidistinguishability",
+      "Lean 4"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/exact-pure-state-pairwise-chernoff-retention-phase-activation",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "title": "Measurement outcomes as a resource in delayed Bell tests",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> One half of either a maximally entangled pair of odd local dimension $d=2r+1$, or of the state orthogonal to it, must be measured before the other half arrives. We fix how informative the first measurement is at the value where a flat rank-$r$ response is possible, and ask how much the resulting error depends on the number of classical outcomes.</p>\n<p><strong>Main Results.</strong> We prove an exact two-sided formula for the excess error. Four outcomes always suffice for zero excess and three never do, whereas commuting effects need a number of outcomes that grows with $d$. With a bounded number $C$ of commuting outcomes the smallest excess is of order $d^{-7/2}$, with the sharp constant $2\\sqrt2$ for $C=3$ and the upper bound $4/\\sqrt{(C-2)(C-1)}$. Rank restrictions and lower bounds on outcome probabilities change the exponent to $3$ or $10/3$.</p>\n<p><strong>Verification Scope.</strong> It rebuilds each measurement family from its defining formulas and checks in exact rational arithmetic the row sums, column sums, admissibility, the informativeness constraint and the closed forms for the quadratic defect; error values come from solving the root equation in 70-digit decimal arithmetic and are compared with the two-sided excess formula and the limiting constants. It checks the recursion for commuting projections for r up to 300, exhaustive non-existence for two small dimensions, and the identities of the two root-equation lemmas on random spectra. Four-projection families are built in floating point for small ranks (corroboration only). Not checked by the script: the general proofs, in particular every lower bound over all measurements. No proof assistant was used. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "entanglement",
+      "Bell nonlocality",
+      "quantum measurement"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/measurement-outcomes-as-a-resource-in-delayed-bell-tests",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

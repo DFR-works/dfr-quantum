@@ -1,0 +1,26 @@
+{
+  "metadata": {
+    "title": "Collective spectral information does not change the limit",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> Let $\\Af(d,k)$ be the largest difference of average von Neumann entropy between two ensembles of $d$-dimensional states whose averaged $k$-copy states are exactly equal (equivalently, between two laws of spectra matching all power-sum products of degree at most $k$), and let $B(d,k)$ be its additive relaxation, which matches only one-eigenvalue moments up to order $k$. We prove that whenever $d/k^2\\to R\\in(0,\\infty)$, both converge to the same limit $\\Psi(R)$.</p>\n<p><strong>Main Results.</strong> The proof is constructive: any two laws on $[0,1)$ with equal moments up to order $k$ lift exactly, for every $d$, to two ensembles of spectra matching every mixed invariant, and a polynomial damping of large eigenvalues makes the lift preserve the entropy asymptotically. A kernel pull-back identity shows that the additive limit exists. No rate, closed formula for $\\Psi$, or sample-complexity consequence is claimed.</p>\n<p><strong>Verification Scope.</strong> Analytic proofs. All asymptotic statements (the main theorem, the limit theorem, the lemmas and the finite-realisation proposition) rest on the written proofs. The three numerical lower bounds for Psi are computer-certified. The proofs underwent internal independent proof reconstruction. This is not external peer review. Selected steps are formalised in Lean (see Lean verification); the paper as a whole is not. Exact computer checks. verify.py, written separately from the other scripts, checks in exact rational arithmetic (apart from one floating-point comparison of the size-biased entropy formula): the folding identities of the degree-amplification lemma; instances of its coefficient bound; the damping polynomial and its inequalities at rational points; the exact lifting by full enumeration for small d and k, including wrong-weight controls; and the three lower bounds. verify_exact.py checks further exact identities and seven complete lifted instances, and certify_lower_bound.py certifies the lower bounds by interval arithmetic. Numerical corroboration only. verify_cleanroom.py evaluates entropies and the amplification and damping inequalities in high-precision floating point. numeric_lift.py uses a floating-point linear program and Monte Carlo sampling. Neither is a certificate. Not checked by computer. The limits k -&gt; infinity, the moment estimates in the proof of the main theorem, and the statements for general k and d are not verified by any script; finite instances cannot establish them.</p>\n<p><strong>Lean verification.</strong> Partial. The file lean/CollectiveSpectralCore.lean (Lean 4.36.0, Mathlib v4.36.0; 24 theorems, no sorry or admit, only the axioms propext, Classical.choice and Quot.sound; report in lean/axioms.txt) checks selected finite, algebraic and combinatorial steps. Checked: parts (a) and (b) of the damping lemma: 0 &lt;= Q_j &lt;= 1 and tQ_j(t) &lt;= (1-t)^{j-1}/(4(j+1)^2) on [0,1]; the polynomial identity S^kp_lambda(X/S)=S^{k-|lambda|}prod_rp_{lambda_r}(X) used in the exact lifting theorem; the size-biased algebra behind the size-biased formula; for the degree-amplification lemma, the coefficient identity, the sign and size of the first bracket, and the tail bound on sum_{l&gt;k}l^{-5}. Not formalized: part (c) of the damping lemma, the Chebyshev expansion lemma, the Fourier folding identity and the remaining estimates of the amplification lemma, the existence of the additive limit, the probabilistic lifting theorem, the main theorem and the certified values. The paper as a whole is not machine verified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/collective-spectral-information-does-not-change-the-limit",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

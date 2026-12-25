@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "The cost of reproducing a quantum experiment",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> An experiment is a known pair of quantum channels, and a hidden bit decides which one every call applies. We ask how many calls of a source pair are needed to reproduce a target pair exactly, either as final states or as a live device that answers successive inputs.</p>\n<p><strong>Main Results.</strong> For sources whose discrimination error decays doubly exponentially, the terminal cost of $m$ target calls is $m\\log_a k+O(1)$, where $a$ and $k$ are the restriction depths of source and target, while the live cost per use is an integer determined by one-use problems on Choi supports. Two fixed qubit-input devices have live cost exactly $2m$ and terminal cost $m+O(1)$. The statements concern exact simulation under a fixed hidden bit; approximate and noisy simulation are not treated.</p>\n<p><strong>Verification Scope.</strong> All theorems are proved analytically in the paper. Selected core steps are also checked in Lean (below); the main theorems themselves are not Lean-verified. The proofs have undergone an internal independent proof reconstruction, which is not external peer review. verify.py checks in exact arithmetic the finite devices of Sections 3 and 8 (effects, ranks, depths, cross spans, the two-call circuit, the probe identities and recursion), finite sizes of the triangular construction and the counting identities used in the proofs. numerics.py is floating-point corroboration only: optimal errors of the qubit pair for n at most 5 by semidefinite programming (compared only with the analytic upper bound; positivity of p_n is proved analytically and is not inferred from solver values), a simulation of the nested tester, sampled values of f(t)/t^k, random tests of the splitting lemma and of the chain construction, and solver evidence for one-query substitution. Neither script establishes a statement for all dimensions, all strategies or all numbers of uses. No claim is made for approximate or noisy simulation, composite or parallel simulation beyond the statement in Section 8, algorithmic decidability of the two live integers, or sources that are not accelerators. Machine checked: the finite-dimensional linear algebra, explicit matrix identities and real-sequence estimates listed above. Proved analytically only: Theorems M, L, C, O and S as statements about channels and strategies, the local law, the programming lemma, the error lower bounds, the derivation of the support conditions used in the one-call argument, and all asymptotic coding and simulation arguments. The main theorems are not machine checked as a whole.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum hypothesis testing",
+      "quantum channel discrimination"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/the-cost-of-reproducing-a-quantum-experiment",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

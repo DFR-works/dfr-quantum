@@ -1,0 +1,3 @@
+9d59da86368f2c270b9b290e091dda75defda607b4f29e402062efad0f968faa  README.md
+cc67aaa00e96acd70bc4036d3899d5ab262be46088fd73dffca43ae43470d940  paper.pdf
+f191e2dc13a8e60c5fccb98710399c453bc2bfe902d10ad3f081683208670ad7  real-and-complex-ranks-on-a-projective-plane-gram-face-source.zip

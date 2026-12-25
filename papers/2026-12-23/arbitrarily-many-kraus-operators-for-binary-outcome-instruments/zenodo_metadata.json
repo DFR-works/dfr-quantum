@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "title": "Arbitrarily many Kraus operators for optimal binary-outcome instruments with free effects",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> We consider the trade-off between preserving states from a finite ensemble and guessing, from one binary outcome, whether the state belongs to a distinguished member. The objective is linear in the instrument and the two effects are free.</p>\n<p><strong>Main Results.</strong> We show that for every $r\\ge2$ there is such a problem, in dimension $r(r+1)/2$ with $r+1$ faithful states, whose optimum cannot be reached with fewer than $r$ Kraus operators on some outcome. Dimension three is the smallest in which more than one Kraus operator per outcome can be needed.</p>\n<p><strong>Verification Scope.</strong> For r = 2, 3, 4 the script rebuilds the states in exact rational arithmetic, checks unit trace, positive definiteness and the block form of the discrimination operator, computes the error term of the rank-gap lemma coefficient by coefficient (floating point for square roots of priors) and checks that the upper bound for r-1 Kraus operators lies below the lower bound without restriction. Not checked by the script: the limiting argument for large penalty and the general theorem. No proof assistant was used. The internal independent proof reconstruction is not external peer review.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum instruments",
+      "quantum measurement"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/arbitrarily-many-kraus-operators-for-binary-outcome-instruments",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

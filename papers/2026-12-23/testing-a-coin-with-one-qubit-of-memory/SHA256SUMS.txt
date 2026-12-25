@@ -1,0 +1,3 @@
+ae6aff317234352b302a539cebbfc66a7e500fbe8032edf7b03589ecf2777689  README.md
+7d85449d9e3c25de2ca6a674ae1e827659014285cf1c2edf7bb7a95e10926ff4  paper.pdf
+38caf23e3a149a6e880d264cdbdf9b431820c7004a80cbbb413adc6f660a6b62  testing-a-coin-with-one-qubit-of-memory-source.zip

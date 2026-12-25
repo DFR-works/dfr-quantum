@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "title": "The universal price of continuous readiness",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-25",
+    "description": "<p><strong>Context.</strong> Continuous readiness is the extra sampling time needed to report correctly at any unannounced deadline.</p>\n<p><strong>Main Results.</strong> Binary passive quantum reporting has worst-case finite-window excess exactly 1/2 and worst-case exponent ratio exactly 3/2, sharp suprema that no single source attains; a finite-list scheduling characterisation of the classical window price is false; the classical price lies in [1+1/e, 3/2]; improved advice bounds and a stationary memory separation are given.</p>\n<p><strong>Verification Scope.</strong> Complete written proofs; finite checks. Not peer reviewed. Partial Lean 4.36.0 + Mathlib formalization (no sorry; only propext, Classical.choice, Quot.sound). Lean checks: the deterministic endowment lemma in pairwise form and its coverage consequence (Lemma 2); the arithmetic giving finite-window excess 1/2 from the two-thirds level; the three-date list with scheduling value exactly 3/16, the pairwise three-level obstruction, and 193/1024 &gt; 3/16; the rational and logarithmic inequalities in the proof of J_2 &gt;= 49/200 and the rescaling arithmetic for J_3; existence of h with h e^h = 1 and 1/(e^{2h} - 1) &gt; 1/3; the surviving-overlap norm bound. Not formalized: the reduction of the statistical problem to the cost game, the mesh and continuum limits, the compactness arguments, the analysis of the explicit 12-label rational experiment, and the quantum instrument constructions.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "sequential hypothesis testing",
+      "anytime decision",
+      "quantum hypothesis testing",
+      "quantum memory",
+      "advice complexity"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-25/universal-price-of-continuous-readiness",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

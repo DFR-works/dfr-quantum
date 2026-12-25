@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "title": "Classical and quantum memory for decisions posed after storage",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "publication_date": "2026-12-23",
+    "description": "<p><strong>Context.</strong> An i.i.d.\\ quantum source with a known ensemble is stored in $R$ classical bits and $Q$ qubits per system before it is revealed which of finitely many decision problems will be posed, and performance is the excess Bayes risk of every possible decision. The achievable region has an exact regularized description, its boundary $Q=0$ is the single-letter rate $R_c(D)=\\min I(R;A)$ over joint measurements, and every code obeys $R\\ge R_c(D+\\Gamma\\sqrt Q)$ with an explicit $\\Gamma$, so a sublinear quantum register cannot help to meet targets that no joint measurement meets.</p>\n<p><strong>Main Results.</strong> For zero excess risk, when the optimal measurements are unique and projective, we give entanglement bounds, an exact region for sources aligned with the decision algebra, a criterion for when decision value needs strictly fewer qubits than the source, and a non-constructive proof that the natural one-letter formula is not optimal. For two complementary qubit decisions we determine the classical boundary and the exact one-letter quantum cost, and reduce the question of its regularization to one inequality, which remains open.</p>\n<p><strong>Verification Scope.</strong> Exact group (rational, cyclotomic, symbolic or interval arithmetic): the 2-design reconstruction identity in dimensions 2 and 3, algebraic identities of the one-letter cost proof (the series comparison up to a finite order), the chain-rule counterexample, and finite instances of the realization lemma and the examples. Numerical group (floating point, random finite instances): corroboration only, including the tests of the open inequality. Negative controls check that false variants are rejected. The script does not prove the general theorems and does not check any asymptotic statement, Winter's compression theorem, the information-disturbance tradeoff or Hastings' counterexample. Lean covers only the steps listed under Lean verification. There is no external peer review.</p>\n<p><strong>Lean verification.</strong> Partial. The file lean/DecisionsAfterStorageCore.lean (Lean 4.36.0, Mathlib v4.36.0; 10 theorems, no sorry or admit, only the axioms propext, Classical.choice and Quot.sound; report in lean/axioms.txt) checks selected finite, algebraic and combinatorial steps. Checked: the 2-design reconstruction identity of the frame lemma, for every dimension of the second system, the POVM property, and the relation (D_w-d)(D_w+1)=0; for the exact one-letter quantum cost: the trace and determinant of EZ, the concavity step (v_Z+v_X)/2 &lt;= sqrt{1-r^2/2}, the coefficient-ratio identity, the single sign change and the inequality sum_k delta_k u^k &gt;= 0 in abstract form, the values b_1&gt;c_1 and b_2&lt;c_2, and the final affine identity. Not formalized: the trace-norm inequality of the frame lemma, the reduction to Kraus effects and the formula for v_Z, the two power-series expansions and their identification with b_k and c_k, attainment, the rate-region theorems and all other results. The paper as a whole is not machine verified.</p>\n<p><strong>AI use disclosure.</strong> This work was conducted with substantial assistance from artificial intelligence systems, and the broader research effort has drawn on models such as Mistral 5 Flash, Gemini Neon, GPT-6.3 Astra, GPT-6.2 Sol, and Claude Opus 5.5. These systems contributed collectively to mathematical reasoning, proof development, computational verification, literature investigation, and manuscript preparation. Individual system contributions are not separately attributed. The mathematical results and accompanying verification materials are provided for independent assessment.</p>",
+    "creators": [
+      {
+        "name": "DFR"
+      }
+    ],
+    "keywords": [
+      "quantum information theory",
+      "quantum memory",
+      "entanglement",
+      "quantum measurement",
+      "sequential decision problems",
+      "Bayesian decision theory"
+    ],
+    "license": "cc-by-4.0",
+    "access_right": "open",
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/DFR-works/dfr-quantum/tree/main/papers/2026-12-23/classical-and-quantum-memory-for-decisions-posed-after-storage",
+        "relation": "isSupplementedBy",
+        "scheme": "url"
+      }
+    ]
+  }
+}

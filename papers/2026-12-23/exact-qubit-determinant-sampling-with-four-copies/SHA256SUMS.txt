@@ -1,0 +1,3 @@
+e86a0ed8dcfd8fb5d2451619e3ab48f0dcfa0c47c51e60989448ed6f5b01915a  README.md
+baa180e8e4bc772fbdf6776b9ae01475bfa703115b24c3adbec81cb0b7e359e6  paper.pdf
+ad6130fcee167a4985ff192db83725d5482ec3e30dd896b75ee6f0583c8a398f  exact-qubit-determinant-sampling-with-four-copies-source.zip
